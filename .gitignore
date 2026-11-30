@@ -8,3 +8,5 @@ data/raw/oxford-repo/
 data/raw/frequency/
 data/raw/frequency.zip
 data/raw/oxford3000.pdf
+
+.playwright-cli/
