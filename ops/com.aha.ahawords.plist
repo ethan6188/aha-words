@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.aha.ahawords</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/ethan/dev/aha-words/ops/aha-words-watchdog.sh</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/ethan/dev/aha-words</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>NODE_ENV</key>
+    <string>production</string>
+    <key>PORT</key>
+    <string>3001</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ThrottleInterval</key>
+  <integer>5</integer>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>StandardOutPath</key>
+  <string>/Users/ethan/Library/Logs/aha-words/server.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/ethan/Library/Logs/aha-words/server.error.log</string>
+</dict>
+</plist>

@@ -33,3 +33,23 @@ npm run dev
 gh auth login -h github.com
 gh repo create aha-words --private --source=. --remote=origin --push
 ```
+
+## 本地常驻服务与域名
+
+安装用户级 macOS 看门狗（开机启动、崩溃自动重启）：
+
+```bash
+cd ~/dev/aha-words
+mkdir -p "$HOME/Library/Logs/aha-words"
+cp ops/com.aha.ahawords.plist "$HOME/Library/LaunchAgents/"
+launchctl bootstrap "gui/$(id -u)" "$HOME/Library/LaunchAgents/com.aha.ahawords.plist"
+launchctl kickstart -k "gui/$(id -u)/com.aha.ahawords"
+```
+
+配置本机域名（需要输入一次 macOS 登录密码）：
+
+```bash
+sudo ~/dev/aha-words/ops/setup-local-domain.sh
+```
+
+配置后访问 `http://localhost:3001`、`http://ahawords.com:3001` 或 `http://www.ahawords.com:3001`。`5173` 保留给其他本地项目。
