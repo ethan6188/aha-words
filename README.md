@@ -53,3 +53,9 @@ sudo ~/dev/aha-words/ops/setup-local-domain.sh
 ```
 
 配置后访问 `http://localhost:3001`、`http://ahawords.com:3001` 或 `http://www.ahawords.com:3001`。`5173` 保留给其他本地项目。
+
+The domain setup script also installs a localhost-only port 80 proxy, so the domain works without `:3001`:
+
+```bash
+sudo ~/dev/aha-words/ops/setup-local-domain.sh
+```
