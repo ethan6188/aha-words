@@ -65,16 +65,21 @@ function writeAtomic(file, contents) {
   fs.renameSync(temp, file);
 }
 
+function assertBackupRemote(url) {
+  // Owner approved public progress in this repository on 2026-12-07.
+  if (!/^(?:git@github\.com:|https:\/\/github\.com\/)ethan6188\/aha-words(?:\.git)?$/.test(url)) {
+    throw new Error('Learning backups are only authorized for ethan6188/aha-words.');
+  }
+}
+
 function backup(root, statusFile, dueOnly = false, now = new Date()) {
   const day = backupDay(now);
   const status = fs.existsSync(statusFile) ? JSON.parse(fs.readFileSync(statusFile, 'utf8')) : {};
   if (dueOnly && status.backupDay >= day) return;
   const payload = snapshot(path.join(root, 'data/aha-words.sqlite'));
   writeAtomic(path.join(root, 'data', filename), payload);
-  // Do not publish personal learning data if repository visibility changes.
-  if (run(root, 'gh', ['repo', 'view', '--json', 'isPrivate', '--jq', '.isPrivate']) !== 'true') {
-    throw new Error('Learning backups require a private GitHub repository.');
-  }
+  assertBackupRemote(run(root, 'git', ['remote', 'get-url', 'origin']));
+  run(root, 'git', ['remote', 'get-url', '--push', '--all', 'origin']).split('\n').forEach(assertBackupRemote);
   const result = pushSnapshot(root, payload, day);
   writeAtomic(statusFile, JSON.stringify({ backupDay: day, checkedAt: now.toISOString(), ...result }, null, 2) + '\n');
   console.log(`${now.toISOString()} Backup verified: ${branch} ${result.commit} (${result.changed ? 'pushed' : 'unchanged'}).`);
@@ -91,4 +96,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { snapshot, backupDay, pushSnapshot, backup };
+module.exports = { snapshot, backupDay, pushSnapshot, backup, assertBackupRemote };

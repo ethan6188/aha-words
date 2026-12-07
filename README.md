@@ -27,7 +27,7 @@ npm run dev
 
 ## GitHub
 
-私有仓库：`ethan6188/aha-words`。代码在 `main`，自动学习进度备份在独立的 `codex/learning-progress` 分支。
+公开仓库：`ethan6188/aha-words`。代码及纯单词词库 `WORDS.md` 在 `main`，自动学习进度备份在独立的 `codex/learning-progress` 分支。仓库所有者已确认代码、词库和学习进度都可以公开。
 
 ## 本地常驻服务与域名
 
@@ -69,7 +69,7 @@ done
 - 用 SQLite 只读事务读取包含 WAL 的一致快照，不停止服务，也不上传数据库、词典缓存或密钥。
 - 快照文件名为 `learning-progress.json`。数据未变化就不创建重复提交；Git 历史保留之前的版本。
 - 只向独立备份分支推送，不切换当前分支、不暂存其他文件、不强推；远端拒绝或网络失败会报错并等待重试。
-- 每次上传前确认仓库仍为私有。后台任务使用现有 GitHub/SSH 认证，不在脚本中保存 token。
+- 每次上传前确认目标仍为已获授权的 `ethan6188/aha-words`；允许向此公开仓库备份学习进度，其他仓库一律拒绝。后台任务使用现有 SSH 认证，不在脚本中保存 token 或私钥。
 - 日志在 `~/Library/Logs/aha-words/`，最近成功状态为 `progress-backup-status.json`。
 
 立即手动备份或执行自动化自检：

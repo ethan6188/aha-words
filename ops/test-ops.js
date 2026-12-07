@@ -4,12 +4,18 @@ const os = require('os');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const Database = require('better-sqlite3');
-const { snapshot, backupDay, pushSnapshot, backup } = require('./backup-progress');
+const { snapshot, backupDay, pushSnapshot, backup, assertBackupRemote } = require('./backup-progress');
 
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'aha-words-ops-test-'));
 const run = (command, args, cwd = temp) => execFileSync(command, args, { cwd, encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] }).trim();
 let db;
 try {
+  assert.doesNotThrow(() => assertBackupRemote('git@github.com:ethan6188/aha-words.git'));
+  assert.doesNotThrow(() => assertBackupRemote('https://github.com/ethan6188/aha-words'));
+  assert.doesNotThrow(() => assertBackupRemote('https://github.com/ethan6188/aha-words.git'));
+  for (const url of ['git@github.com:someone/aha-words.git', 'https://github.com/ethan6188/other.git', 'https://github.com.evil.test/ethan6188/aha-words.git', 'https://token@github.com/ethan6188/aha-words.git']) {
+    assert.throws(() => assertBackupRemote(url), /only authorized/);
+  }
   assert.equal(backupDay(new Date('2026-12-07T22:59:59+08:00')), '2026-12-06');
   assert.equal(backupDay(new Date('2026-12-07T23:00:00+08:00')), '2026-12-07');
   assert.equal(backupDay(new Date('2026-12-08T00:30:00+08:00')), '2026-12-07');
@@ -100,7 +106,7 @@ try {
     assert.equal(fs.existsSync(restarted), failures >= 3);
     if (failures >= 3) assert.equal(fs.readFileSync(restarted, 'utf8').trim(), `kickstart -k gui/${process.getuid()}/com.aha.ahawords`);
   }
-  console.log('PASS: WAL snapshots, schedule/catch-up, isolated/idempotent Git pushes, failure safety, health-check recovery.');
+  console.log('PASS: authorized public backup target, WAL snapshots, schedule/catch-up, isolated/idempotent Git pushes, failure safety, health-check recovery.');
 } finally {
   if (db) db.close();
   fs.rmSync(temp, { recursive: true, force: true });
