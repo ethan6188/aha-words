@@ -3,6 +3,8 @@ dist/
 data/*.sqlite
 data/*.sqlite-shm
 data/*.sqlite-wal
+data/learning-progress.json
+data/learning-progress.json.*.tmp
 .DS_Store
 data/raw/oxford-repo/
 data/raw/frequency/

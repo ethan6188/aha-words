@@ -10,7 +10,7 @@ npm run seed
 npm run dev
 ```
 
-打开 http://localhost:5173 。前端是 React + TypeScript + Vite，后端是 Express，数据存储在 `data/aha-words.sqlite`。
+开发模式打开 http://localhost:5180 。前端是 React + TypeScript + Vite，后端是 Express，数据存储在 `data/aha-words.sqlite`。
 
 ## 数据来源
 
@@ -27,12 +27,7 @@ npm run dev
 
 ## GitHub
 
-当前工作区已整理好可提交的源码和词表导入数据。推送前请配置 GitHub 认证：
-
-```bash
-gh auth login -h github.com
-gh repo create aha-words --private --source=. --remote=origin --push
-```
+私有仓库：`ethan6188/aha-words`。代码在 `main`，自动学习进度备份在独立的 `codex/learning-progress` 分支。
 
 ## 本地常驻服务与域名
 
@@ -46,16 +41,47 @@ launchctl bootstrap "gui/$(id -u)" "$HOME/Library/LaunchAgents/com.aha.ahawords.
 launchctl kickstart -k "gui/$(id -u)/com.aha.ahawords"
 ```
 
-配置本机域名（需要输入一次 macOS 登录密码）：
+配置本机域名（会弹出 macOS 管理员授权窗口，密码只在系统窗口输入）：
 
 ```bash
-sudo ~/dev/aha-words/ops/setup-local-domain.sh
+~/dev/aha-words/ops/setup-local-domain.sh
 ```
 
-配置后访问 `http://localhost:3001`、`http://ahawords.com:3001` 或 `http://www.ahawords.com:3001`。`5173` 保留给其他本地项目。
+配置后访问 `http://ahawords.com/`、`http://www.ahawords.com/`，备用地址为 `http://localhost:3001/`。域名仅在这台 Mac 生效，80 端口代理仅监听本机回环地址。`5173` 保留给其他本地项目。
 
-The domain setup script also installs a localhost-only port 80 proxy, so the domain works without `:3001`:
+### 无响应看门狗与每日学习进度备份
+
+现有 `KeepAlive` 看门狗负责异常退出后自动启动；额外的健康检查每 60 秒检查数据接口，连续三次失败才重启，并确认恢复。健康时不重启现有服务。
+
+安装健康检查和备份后台任务（无需管理员权限，不重启主服务）：
 
 ```bash
-sudo ~/dev/aha-words/ops/setup-local-domain.sh
+mkdir -p "$HOME/Library/Logs/aha-words"
+for name in health backup; do
+  cp "ops/com.aha.ahawords.$name.plist" "$HOME/Library/LaunchAgents/"
+  launchctl bootstrap "gui/$(id -u)" "$HOME/Library/LaunchAgents/com.aha.ahawords.$name.plist"
+done
+```
+
+备份每天北京时间 **23:00** 执行；登录时补查漏备份，失败后每小时重试。Mac 睡眠时日历任务会在唤醒后补执行；关机期间无法运行，登录后备份当时最新数据。系统时区应保持 `Asia/Shanghai`。
+
+- 备份内容：单词复习状态、到期时间、熟练度、复习次数、口语完成记录、学习设置。按单词及口语内容标识，不依赖可能变化的数据库 ID。
+- 用 SQLite 只读事务读取包含 WAL 的一致快照，不停止服务，也不上传数据库、词典缓存或密钥。
+- 快照文件名为 `learning-progress.json`。数据未变化就不创建重复提交；Git 历史保留之前的版本。
+- 只向独立备份分支推送，不切换当前分支、不暂存其他文件、不强推；远端拒绝或网络失败会报错并等待重试。
+- 每次上传前确认仓库仍为私有。后台任务使用现有 GitHub/SSH 认证，不在脚本中保存 token。
+- 日志在 `~/Library/Logs/aha-words/`，最近成功状态为 `progress-backup-status.json`。
+
+立即手动备份或执行自动化自检：
+
+```bash
+node ops/backup-progress.js
+node ops/test-ops.js
+```
+
+导出远端备份（不会覆盖当前学习数据；恢复前请另存现有数据库）：
+
+```bash
+git fetch origin codex/learning-progress
+git show FETCH_HEAD:learning-progress.json > /tmp/aha-words-learning-progress.json
 ```
