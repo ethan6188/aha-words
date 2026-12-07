@@ -1,11 +1,9 @@
-a couple
 abandon
 abandoned
 ability
 able
 abortion
 about
-about the frequency list
 above
 abroad
 absence
@@ -27,9 +25,7 @@ accommodation
 accompany
 accomplish
 accord
-according to
 account
-account for
 accurate
 accurately
 accuse
@@ -52,9 +48,6 @@ actually
 ad
 adapt
 add
-add on
-add up
-add up to
 addition
 additional
 address
@@ -115,11 +108,9 @@ alcohol
 alcoholic
 alive
 all
-all right
 allege
 allied
 allow
-allow for
 ally
 almost
 alone
@@ -146,7 +137,6 @@ ambulance
 amendment
 among
 amount
-amount to
 amuse
 amused
 amusing
@@ -185,7 +175,6 @@ anything
 anyway
 anywhere
 apart
-apart from
 apartment
 apologize
 apparent
@@ -222,7 +211,6 @@ arrangement
 arrest
 arrival
 arrive
-arrive at
 arrow
 art
 article
@@ -234,7 +222,6 @@ artistically
 as
 ashamed
 aside
-aside from
 ask
 asleep
 aspect
@@ -262,7 +249,6 @@ attack
 attempt
 attempted
 attend
-attend to
 attendance
 attention
 attitude
@@ -293,7 +279,6 @@ awkward
 awkwardly
 baby
 back
-back up
 background
 backward
 backwards
@@ -315,7 +300,6 @@ barely
 bargain
 barrier
 base
-base on
 based
 basic
 basically
@@ -326,18 +310,15 @@ battery
 battle
 bay
 be
-be left over
 beach
 beak
 bear
 beard
 beat
-beat up
 beautiful
 beautifully
 beauty
 because
-because of
 become
 bed
 bedroom
@@ -353,10 +334,8 @@ behaviour
 behind
 belief
 believe
-believe in
 bell
 belong
-belong to
 below
 belt
 bend
@@ -402,8 +381,6 @@ blonde
 blood
 bloody
 blow
-blow out
-blow up
 blue
 board
 boat
@@ -439,18 +416,10 @@ brand
 brave
 bread
 break
-break down
-break in
-break into
-break off
-break out
-break up
 breakfast
 breast
 breath
 breathe
-breathe in
-breathe out
 breathing
 breed
 brick
@@ -461,11 +430,6 @@ bright
 brightly
 brilliant
 bring
-bring back
-bring down
-bring forward
-bring out
-bring up
 broad
 broadcast
 broadly
@@ -476,17 +440,13 @@ brush
 bubble
 budget
 build
-build up
 building
 bullet
 bunch
 burden
 burn
-burn down
 burnt
 burst
-burst into
-burst out
 bury
 bus
 bush
@@ -506,13 +466,8 @@ cake
 calculate
 calculation
 call
-call back
-call for
-call off
-call up
 called
 calm
-calm down
 calmly
 camera
 camp
@@ -536,7 +491,6 @@ carbon
 card
 cardboard
 care
-care for
 career
 careful
 carefully
@@ -545,8 +499,6 @@ carelessly
 carpet
 carrot
 carry
-carry on
-carry out
 case
 cash
 cast
@@ -554,7 +506,6 @@ castle
 cat
 catalog
 catch
-catch up
 category
 cause
 cd
@@ -563,7 +514,6 @@ ceiling
 celebrate
 celebration
 cell
-cell phone
 cent
 center
 centimetre
@@ -584,7 +534,6 @@ champion
 championship
 chance
 change
-change round
 channel
 chapter
 character
@@ -595,19 +544,11 @@ charity
 charm
 chart
 chase
-chase away
 chat
 cheap
 cheaply
 cheat
-cheat of
 check
-check in
-check into
-check on
-check out
-check over
-check up on
 cheek
 cheerful
 cheerfully
@@ -628,8 +569,6 @@ chocolate
 choice
 choose
 chop
-chop down
-chop off
 church
 cigarette
 cinema
@@ -648,10 +587,7 @@ classical
 classroom
 clause
 clean
-clean up
 clear
-clear out
-clear up
 clearly
 clerk
 clever
@@ -693,17 +629,6 @@ column
 combination
 combine
 come
-come across
-come down
-come from
-come in
-come off
-come on
-come out
-come round
-come to
-come up
-come up to
 comedy
 comfort
 comfortable
@@ -746,7 +671,6 @@ compromise
 compute
 computer
 concentrate
-concentrate on
 concentration
 concept
 concern
@@ -786,7 +710,6 @@ considerable
 considerably
 consideration
 consist
-consist of
 consistent
 constant
 constantly
@@ -828,7 +751,6 @@ cooker
 cookie
 cooking
 cool
-cool down
 cooperation
 cope
 copy
@@ -848,7 +770,6 @@ could
 council
 counsel
 count
-count on
 counter
 country
 countryside
@@ -859,7 +780,6 @@ course
 court
 cousin
 cover
-cover up
 coverage
 covered
 covering
@@ -875,7 +795,6 @@ creation
 creative
 creature
 credit
-credit card
 crew
 crime
 criminal
@@ -889,7 +808,6 @@ criticism
 criticize
 crop
 cross
-cross out
 crowd
 crowded
 crown
@@ -897,7 +815,6 @@ crucial
 cruel
 crush
 cry
-cry out
 cultural
 culture
 cup
@@ -907,7 +824,6 @@ cure
 curious
 curiously
 curl
-curl up
 curly
 currency
 current
@@ -919,11 +835,6 @@ custom
 customer
 customs
 cut
-cut back
-cut down
-cut off
-cut out
-cut up
 cycle
 cycling
 dad
@@ -942,14 +853,11 @@ darkness
 data
 database
 date
-date back
 daughter
 day
 dead
 deaf
 deal
-deal in
-deal with
 dealer
 dear
 death
@@ -959,7 +867,6 @@ decade
 decay
 december
 decide
-decide on
 decision
 declare
 decline
@@ -999,7 +906,6 @@ deny
 department
 departure
 depend
-depend on
 dependent
 deposit
 depress
@@ -1008,7 +914,6 @@ depressing
 depression
 depth
 derive
-derive from
 describe
 description
 desert
@@ -1033,7 +938,6 @@ develop
 development
 device
 devote
-devote to
 devoted
 diagram
 dialog
@@ -1041,8 +945,6 @@ diamond
 diary
 dictionary
 die
-die away
-die out
 diet
 differ
 difference
@@ -1063,7 +965,6 @@ dirty
 disabled
 disadvantage
 disagree
-disagree with doing
 disagreement
 disappear
 disappoint
@@ -1111,9 +1012,6 @@ division
 divorce
 divorced
 do
-do up
-do with
-do without
 doctor
 document
 dog
@@ -1139,23 +1037,17 @@ drawer
 drawing
 dream
 dress
-dress up
 dressed
 drink
 drive
-drive away
-drive off
 driver
 driving
 drop
-drop out
 drug
 drugstore
 drum
 drunk
 dry
-dry off
-dry up
 due
 dull
 dump
@@ -1165,7 +1057,6 @@ duty
 dvd
 dying
 each
-each other
 ear
 early
 earn
@@ -1176,8 +1067,6 @@ east
 eastern
 easy
 eat
-eat out
-eat up
 economic
 economy
 edge
@@ -1243,8 +1132,6 @@ encounter
 encourage
 encouragement
 end
-end in
-end up
 ending
 enemy
 energy
@@ -1379,7 +1266,6 @@ extreme
 extremely
 eye
 face
-face up to
 facility
 fact
 factor
@@ -1448,12 +1334,8 @@ fifty
 fight
 fighting
 figure
-figure out
 file
 fill
-fill in
-fill out
-fill up
 film
 filter
 final
@@ -1461,12 +1343,10 @@ finally
 finance
 financial
 find
-find out
 fine
 finely
 finger
 finish
-finish off
 finished
 fire
 firm
@@ -1476,7 +1356,6 @@ firstly
 fish
 fishing
 fit
-fit in
 five
 fix
 fixed
@@ -1504,7 +1383,6 @@ fold
 folding
 folk
 follow
-follow up
 following
 food
 fool
@@ -1547,7 +1425,6 @@ freedom
 freely
 freeze
 frequency
-frequency list
 frequent
 frequently
 fresh
@@ -1571,7 +1448,6 @@ full
 fully
 fun
 function
-function as
 functional
 fund
 fundamental
@@ -1616,32 +1492,11 @@ genuinely
 geography
 gesture
 get
-get away
-get away with
-get back
-get by
-get in
-get into
-get off
-get on
-get on with
-get out of
-get over
-get round
-get round to
-get through
-get up
 giant
 gift
 girl
 girlfriend
 give
-give away
-give back
-give in
-give off
-give out
-give up
 glad
 glance
 glass
@@ -1649,26 +1504,6 @@ global
 glove
 glue
 go
-go ahead
-go away
-go back
-go back to
-go by
-go down
-go into
-go off
-go on
-go on doing
-go out
-go out with
-go over
-go round
-go through
-go through with
-go to
-go up
-go with
-go without
 goal
 god
 gold
@@ -1710,7 +1545,6 @@ grocery
 ground
 group
 grow
-grow up
 growth
 guarantee
 guard
@@ -1729,23 +1563,9 @@ half
 hall
 hammer
 hand
-hand back
-hand down
-hand in
-hand out
-hand over
-hand round
 handle
 hang
-hang about
-hang about with
-hang around
-hang around with
-hang on
-hang on to
-hang up
 happen
-happen to
 happily
 happiness
 happy
@@ -1759,9 +1579,6 @@ hat
 hate
 hatred
 have
-have back
-have on
-have to
 he
 head
 headache
@@ -1769,12 +1586,9 @@ heal
 health
 healthy
 hear
-hear from
-hear of
 hearing
 heart
 heat
-heat up
 heating
 heaven
 heavily
@@ -1784,7 +1598,6 @@ height
 hell
 hello
 help
-help out
 helpful
 hence
 her
@@ -1805,7 +1618,6 @@ himself
 hint
 hip
 hire
-hire out
 his
 historian
 historic
@@ -1814,11 +1626,6 @@ history
 hit
 hobby
 hold
-hold back
-hold on
-hold on to
-hold out
-hold up
 holder
 hole
 holiday
@@ -1860,16 +1667,13 @@ hungry
 hunt
 hunting
 hurry
-hurry up
 hurt
 husband
 hypothesis
 ice
-ice cream
 idea
 ideal
 identify
-identify with
 identity
 if
 ignore
@@ -1961,13 +1765,10 @@ insert
 inside
 insight
 insist
-insist on
-insist on doing
 inspire
 install
 instance
 instead
-instead of
 institute
 institution
 institutional
@@ -2036,7 +1837,6 @@ jelly
 jewellery
 job
 join
-join in
 joint
 jointly
 joke
@@ -2059,10 +1859,6 @@ justified
 justify
 keen
 keep
-keep out
-keep out of
-keep up
-keep up with
 key
 keyboard
 kick
@@ -2083,8 +1879,6 @@ knit
 knitted
 knitting
 knock
-knock down
-knock out
 knot
 know
 knowledge
@@ -2110,7 +1904,6 @@ later
 latest
 latter
 laugh
-laugh at
 laughter
 launch
 law
@@ -2129,7 +1922,6 @@ learn
 least
 leather
 leave
-leave out
 lecture
 left
 leg
@@ -2143,8 +1935,6 @@ length
 less
 lesson
 let
-let down
-let off
 letter
 level
 liability
@@ -2154,8 +1944,6 @@ licence
 license
 lid
 lie
-lie around
-lie down
 life
 lift
 light
@@ -2163,7 +1951,6 @@ lightly
 like
 likely
 limit
-limit to
 limitation
 limited
 line
@@ -2179,9 +1966,6 @@ literature
 litre
 little
 live
-live on
-live through
-live together
 lively
 living
 load
@@ -2192,26 +1976,12 @@ locate
 located
 location
 lock
-lock up
 log
 logic
 logical
 lonely
 long
 look
-look after
-look at
-look down on
-look forward to
-look into
-look on
-look on with
-look out
-look out for
-look round
-look through
-look up
-look up to
 loose
 loosely
 lord
@@ -2247,9 +2017,6 @@ maintenance
 major
 majority
 make
-make into
-make up
-make up for
 make-up
 maker
 male
@@ -2276,7 +2043,6 @@ mass
 massive
 master
 match
-match up
 matching
 mate
 material
@@ -2302,8 +2068,6 @@ medical
 medicine
 medium
 meet
-meet up
-meet with
 meeting
 melt
 member
@@ -2345,18 +2109,14 @@ minority
 minute
 mirror
 miss
-miss out
 missing
 mission
 mistake
-mistake for
 mistaken
 mix
-mix up
 mixed
 mixture
 mobile
-mobile phone
 mode
 model
 moderate
@@ -2392,12 +2152,8 @@ mountain
 mouse
 mouth
 move
-move in
-move out
-move over
 movement
 movie
-movie theater
 moving
 mr
 mrs
@@ -2464,7 +2220,6 @@ newly
 news
 newspaper
 next
-next to
 nice
 nicely
 niece
@@ -2476,7 +2231,6 @@ ninetieth
 ninety
 ninth
 no
-no one
 nobody
 noise
 noisily
@@ -2492,7 +2246,6 @@ northern
 nose
 not
 note
-note down
 nothing
 notice
 noticeable
@@ -2505,7 +2258,6 @@ nowadays
 nowhere
 nuclear
 number
-numbers table name
 numerous
 nurse
 nut
@@ -2523,7 +2275,6 @@ occasionally
 occupied
 occupy
 occur
-occur to
 ocean
 october
 odd
@@ -2549,13 +2300,11 @@ old-fashioned
 on
 once
 one
-one another
 onion
 online
 only
 onto
 open
-open up
 opening
 openly
 opera
@@ -2586,7 +2335,6 @@ originally
 other
 otherwise
 ought
-ought to
 our
 ours
 ourselves
@@ -2606,12 +2354,10 @@ overcome
 overseas
 owe
 own
-own up
 owner
 ownership
 pace
 pack
-pack up
 package
 packaging
 packet
@@ -2644,12 +2390,6 @@ partner
 partnership
 party
 pass
-pass away
-pass by
-pass on
-pass out
-pass round
-pass through
 passage
 passenger
 passing
@@ -2662,9 +2402,6 @@ patient
 pattern
 pause
 pay
-pay back
-pay out
-pay up
 payment
 peace
 peaceful
@@ -2678,7 +2415,6 @@ pension
 people
 pepper
 per
-per cent
 perceive
 percent
 percentage
@@ -2718,12 +2454,10 @@ physically
 physics
 piano
 pick
-pick up
 picture
 piece
 pig
 pile
-pile up
 pill
 pilot
 pin
@@ -2743,8 +2477,6 @@ plastic
 plate
 platform
 play
-play about
-play with
 player
 pleasant
 pleasantly
@@ -2755,14 +2487,12 @@ pleasure
 plenty
 plot
 plug
-plug in
 plus
 pocket
 poem
 poet
 poetry
 point
-point out
 pointed
 poison
 poisonous
@@ -2795,7 +2525,6 @@ possibility
 possible
 possibly
 post
-post office
 pot
 potato
 potential
@@ -2845,13 +2574,11 @@ priest
 primarily
 primary
 prime
-prime minister
 prince
 princess
 principal
 principle
 print
-print off
 printer
 printing
 prior
@@ -2920,15 +2647,6 @@ publish
 publisher
 publishing
 pull
-pull apart
-pull down
-pull in
-pull off
-pull out
-pull over
-pull through
-pull together
-pull up
 pump
 punch
 punish
@@ -2941,21 +2659,7 @@ purple
 purpose
 pursue
 push
-push about
-push forward
 put
-put away
-put back
-put down
-put forward
-put in
-put off
-put on
-put out
-put through
-put together
-put up
-put up with
 qualification
 qualified
 qualify
@@ -2998,8 +2702,6 @@ reach
 react
 reaction
 read
-read out
-read over
 reader
 reading
 ready
@@ -3019,7 +2721,6 @@ recent
 recently
 reception
 reckon
-reckon on
 recognition
 recognize
 recommend
@@ -3033,7 +2734,6 @@ red
 reduce
 reduction
 refer
-refer to
 reference
 reflect
 reflection
@@ -3056,7 +2756,6 @@ regulate
 regulation
 reject
 relate
-relate to
 related
 relation
 relationship
@@ -3072,7 +2771,6 @@ relief
 religion
 religious
 rely
-rely on
 remain
 remaining
 remains
@@ -3081,7 +2779,6 @@ remarkable
 remarkably
 remember
 remind
-remind of
 remote
 removal
 remove
@@ -3115,7 +2812,6 @@ resistance
 resolution
 resolve
 resort
-resort to
 resource
 respect
 respectively
@@ -3130,7 +2826,6 @@ restrict
 restricted
 restriction
 result
-result in
 retail
 retain
 retire
@@ -3156,7 +2851,6 @@ riding
 right
 rightly
 ring
-ring back
 rise
 risk
 rival
@@ -3188,15 +2882,9 @@ rudely
 ruin
 ruined
 rule
-rule out
 ruler
 rumour
 run
-run after
-run away
-run out
-run over
-run through
 runner
 running
 rural
@@ -3233,7 +2921,6 @@ say
 scale
 scan
 scare
-scare off
 scared
 scene
 schedule
@@ -3252,7 +2939,6 @@ screen
 screw
 sea
 seal
-seal off
 search
 season
 seat
@@ -3267,8 +2953,6 @@ sector
 secure
 security
 see
-see about
-see to
 seed
 seek
 seem
@@ -3278,13 +2962,9 @@ selection
 self
 self-
 sell
-sell off
-sell out
 senate
 senator
 send
-send for
-send off
 senior
 sense
 sensible
@@ -3305,11 +2985,7 @@ server
 service
 session
 set
-set off
-set out
-set up
 settle
-settle down
 settlement
 seven
 seventeen
@@ -3353,7 +3029,6 @@ shocked
 shocking
 shoe
 shoot
-shoot down
 shooting
 shop
 shopping
@@ -3365,15 +3040,8 @@ should
 shoulder
 shout
 show
-show off
-show round
-show up
 shower
 shut
-shut down
-shut in
-shut out
-shut up
 shy
 sick
 side
@@ -3406,7 +3074,6 @@ sink
 sir
 sister
 sit
-sit down
 site
 situate
 situation
@@ -3476,7 +3143,6 @@ soon
 sore
 sorry
 sort
-sort out
 soul
 sound
 soup
@@ -3487,8 +3153,6 @@ southern
 space
 spare
 speak
-speak out
-speak up
 speaker
 special
 specialist
@@ -3500,7 +3164,6 @@ specifically
 specify
 speech
 speed
-speed up
 spell
 spelling
 spend
@@ -3512,7 +3175,6 @@ spirit
 spiritual
 spite
 split
-split up
 spoil
 spoken
 sponsor
@@ -3521,7 +3183,6 @@ sport
 spot
 spray
 spread
-spread out
 spring
 square
 squeeze
@@ -3534,19 +3195,10 @@ stair
 stake
 stamp
 stand
-stand back
-stand by
-stand for
-stand out
-stand up
-stand up for
 standard
 star
 stare
 start
-start off
-start out
-start up
 state
 statement
 station
@@ -3554,8 +3206,6 @@ statistic
 statue
 status
 stay
-stay away
-stay out of
 steadily
 steady
 steal
@@ -3567,9 +3217,6 @@ steer
 stem
 step
 stick
-stick out
-stick to
-stick up
 sticky
 stiff
 stiffly
@@ -3647,7 +3294,6 @@ suitable
 suitcase
 suited
 sum
-sum up
 summarize
 summary
 summer
@@ -3692,10 +3338,8 @@ swell
 swelling
 swim
 swimming
-swimming pool
 swing
 switch
-switch off
 swollen
 symbol
 sympathetic
@@ -3707,14 +3351,6 @@ tablet
 tackle
 tail
 take
-take away
-take back
-take down
-take in
-take off
-take on
-take over
-take up
 tale
 talent
 talk
@@ -3733,7 +3369,6 @@ teacher
 teaching
 team
 tear
-tear up
 technical
 technique
 technology
@@ -3741,7 +3376,6 @@ teenager
 telephone
 television
 tell
-tell off
 temperature
 temporarily
 temporary
@@ -3762,13 +3396,9 @@ test
 text
 than
 thank
-thank you
 thanks
 that
 the
-the list
-the unemployed
-the unexpected
 theater
 theatre
 their
@@ -3790,11 +3420,6 @@ thief
 thin
 thing
 think
-think about
-think of
-think of as
-think over
-think up
 thinking
 third
 thirst
@@ -3819,15 +3444,12 @@ throat
 through
 throughout
 throw
-throw away
-throw out
 thumb
 thursday
 thus
 ticket
 tidy
 tie
-tie up
 tight
 tightly
 till
@@ -3836,9 +3458,7 @@ timetable
 tin
 tiny
 tip
-tip over
 tire
-tire out
 tired
 tiring
 tissue
@@ -3915,23 +3535,11 @@ truly
 trust
 truth
 try
-try on
-try out
 tube
 tuesday
 tune
 tunnel
 turn
-turn back
-turn down
-turn into
-turn off
-turn on
-turn out
-turn over
-turn round
-turn to
-turn up
 tv
 twelfth
 twelve
@@ -4014,7 +3622,6 @@ upon
 upper
 upset
 upsetting
-upside down
 upstairs
 upward
 upwards
@@ -4023,8 +3630,6 @@ urge
 urgent
 us
 use
-use up
-used to
 useful
 useless
 user
@@ -4084,8 +3689,6 @@ wait
 waiter
 wake
 walk
-walk out
-walk up
 walking
 wall
 wallet
@@ -4093,20 +3696,13 @@ wander
 want
 war
 warm
-warm up
 warmth
 warn
 warning
 wash
-wash away
-wash off
-wash out
-wash up
 washing
 waste
 watch
-watch out
-watch out for
 water
 wave
 way
@@ -4117,9 +3713,6 @@ wealth
 wealthy
 weapon
 wear
-wear away
-wear off
-wear out
 weather
 web
 website
@@ -4135,7 +3728,6 @@ weird
 welcome
 welfare
 well
-well known
 west
 western
 wet
@@ -4195,7 +3787,6 @@ wooden
 wool
 word
 work
-work out
 worker
 working
 world
@@ -4213,8 +3804,6 @@ wrap
 wrapping
 wrist
 write
-write back
-write down
 writer
 writing
 written
